@@ -3,7 +3,8 @@
 <p align="center"> 
 	<img src="https://raw.githubusercontent.com/CARE-SM/CARE-Semantic-Model/main/images/CARE-SM_logo.png"width="400" height="400"> 
 <p align="center" > </p> 
-
+<p align="center"><b>Take CARE of your data!</b></p>
+<p align="center"><b>FAIRly!</b></p> 
 <hr>
 
 * [What is CARE-SM for](#introduction-to-care-sm)
@@ -12,7 +13,6 @@
     * [Core structure](#core-structure)
     * [List of defined data elements](#list-of-defined-data-elements)
 * [Data model implementation](#implementation)
-* [Full Documentation](#full-documentation)
 * [Communication and feedback](#communication-and-feedback)
 * [Cite us](#cite-us)
 * [Acknowledgement](#acknowledgement)
@@ -70,41 +70,42 @@ Based on CARE-SM Core structure, several data element representations can be per
 
 1. Demographic personal information:
 
-    * [Birthdate]() - patient date of birth
-    * [Sex]() -  patient sex at birth
-    * [Body measurement]() - patient physical measurement of the body. 
+    * [Birthdate](https://github.com/CARE-SM/CARE-Semantic-Model/wiki/CARE-SM-Birthdate) - patient date of birth
+    * [Sex](https://github.com/CARE-SM/CARE-Semantic-Model/wiki/CARE-SM-Sex) -  patient sex at birth
+    * [Body measurement](https://github.com/CARE-SM/CARE-Semantic-Model/wiki/CARE-SM-Body_measurement) - patient physical measurement of the body. 
 
 2. Participation status:
-    * [Status]() - patient alive or dead status
-    * [Deathdate]() -  patient date of death
+    * [Status](https://github.com/CARE-SM/CARE-Semantic-Model/wiki/CARE-SM-Status) - patient alive or dead status
+    * [Deathdate](https://github.com/CARE-SM/CARE-Semantic-Model/wiki/CARE-SM-Deathdate) -  patient date of death
 
 3. Medical history:
-    * [First confirmed visit]() - patient first contact with specialized center
-    * [Symptoms onset]() - patient signs/symptoms onset
+    * [First confirmed visit](https://github.com/CARE-SM/CARE-Semantic-Model/wiki/CARE-SM-First_visit) - patient first contact with specialized center
+    * [Symptoms onset](https://github.com/CARE-SM/CARE-Semantic-Model/wiki/CARE-SM-Symptoms_onset) - patient signs/symptoms onset
 
 4. Conditions and medical findings:
-    * [Diagnosis]() - patient disease diagnosis
-    * [Symptoms and phenotype assessment]() -  patient date of signs/symptoms and its onset
-    * [Genetic information]() -  genetic diagnosis retained by the specialized center
-    * [Disability]() - patient disability score
-    * [Laboratory Measurement]() - patient laboratory measurements.
-    * [Imaging]() -  any patient medical imaging data.
+    * [Diagnosis](https://github.com/CARE-SM/CARE-Semantic-Model/wiki/CARE-SM-Diagnosis) - patient disease diagnosis
+    * [Symptoms and phenotype assessment](https://github.com/CARE-SM/CARE-Semantic-Model/wiki/CARE-SM-Symptoms) -  patient date of signs/symptoms and its onset
+    * [Genetic information](https://github.com/CARE-SM/CARE-Semantic-Model/wiki/CARE-SM-Genotype) -  genetic diagnosis retained by the specialized center
+    * [Disability](https://github.com/CARE-SM/CARE-Semantic-Model/wiki/CARE-SM-Disability) - patient disability score
+    * [Laboratory Measurement](https://github.com/CARE-SM/CARE-Semantic-Model/wiki/CARE-SM-Laboratory) - patient laboratory measurements.
+    * [Medical imaging](https://github.com/CARE-SM/CARE-Semantic-Model/wiki/CARE-SM-Imaging) -  any patient medical imaging data.
 
 5. Research availability and consent:
-    * [Biobank]() - availability of subject's samples in a biobank
-    * [Consent]() -  consent given by a subject
+    * [Biobank](https://github.com/CARE-SM/CARE-Semantic-Model/wiki/CARE-SM-Biobank) - availability of subject's samples in a biobank
+    * [Consent](https://github.com/CARE-SM/CARE-Semantic-Model/wiki/CARE-SM-Consent) -  consent given by a subject
 
 6. Treatment-related interventions:
-    * [Medications]() - patient medications based on a prescription.
-    * [Treatment/Therapy]() -  any component presented in treatment  and therapy procedures.
+    * [Medication](https://github.com/CARE-SM/CARE-Semantic-Model/wiki/CARE-SM-Medication) - patient medications based on a prescription.
+    * [Medical intervetion](https://github.com/CARE-SM/CARE-Semantic-Model/wiki/CARE-SM-Intervention) -  any component presented in treatment and therapy/surgery procedures.
 
 7. Clinical trials:
-    * [Clinical Trials]() -  patient participation in clinical trials.
+    * [Clinical Trials](https://github.com/CARE-SM/CARE-Semantic-Model/wiki/CARE-SM-Clinical_trials) -  patient participation in clinical trials.
 
 
 ## Implementation
 
 This repository is mainly dedicated to present the principles behind the data model and its behavior. To know more about hot to implement it, visit [the implementation repository](https://github.com/CARE-SM/CARE-SM-Implementation).
+
 
 ## Communication and feedback
 Your feedback is more than welcome. It will help us improve our semantic data model. Please use [github issues](https://github.com/CARE-SM/CARE-Semantic-Model/issues) to provide your feedback.
