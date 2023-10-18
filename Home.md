@@ -96,7 +96,7 @@ Based on CARE-SM Core structure, several data element representations can be per
 
 6. Treatment-related interventions:
     * [Medication](https://github.com/CARE-SM/CARE-Semantic-Model/wiki/CARE-SM-Medication) - patient medications based on a prescription.
-    * [Medical intervetion](https://github.com/CARE-SM/CARE-Semantic-Model/wiki/CARE-SM-Intervention) -  any component presented in treatment and therapy/surgery procedures.
+    * [Medical intervention](https://github.com/CARE-SM/CARE-Semantic-Model/wiki/CARE-SM-Intervention) -  any component presented in treatment and therapy/surgery procedures.
 
 7. Clinical trials:
     * [Clinical Trials](https://github.com/CARE-SM/CARE-Semantic-Model/wiki/CARE-SM-Clinical_trials) -  patient participation in clinical trials.

@@ -24,6 +24,6 @@
         * [Consent](https://github.com/CARE-SM/CARE-Semantic-Model/wiki/CARE-SM-Consent)
     * Treatment-related interventions:
         * [Medication](https://github.com/CARE-SM/CARE-Semantic-Model/wiki/CARE-SM-Medication)
-        * [Medical intervetion](https://github.com/CARE-SM/CARE-Semantic-Model/wiki/CARE-SM-Intervention) 
+        * [Medical intervention](https://github.com/CARE-SM/CARE-Semantic-Model/wiki/CARE-SM-Intervention) 
     * Clinical trials:
         * [Clinical Trials](https://github.com/CARE-SM/CARE-Semantic-Model/wiki/CARE-SM-Clinical_trials)
