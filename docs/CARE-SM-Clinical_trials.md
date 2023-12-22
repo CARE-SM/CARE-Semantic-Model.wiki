@@ -9,3 +9,15 @@ The module shows how the individual, defined as a patient, possesses a medical c
         <img src="https://raw.githubusercontent.com/CARE-SM/CARE-Semantic-Model/main/images/CARE-SM-Clinical_trials.png">
     </a>
 </p>
+
+**OBO Foundry terms used:**
+
+OBI:patient role: http://purl.obolibrary.org/obo/OBI_0000093
+
+NCIT:Clinical trial: http://purl.obolibrary.org/obo/NCIT_C71104
+
+NCIT:Clinical Trial Final Report: http://purl.obolibrary.org/obo/NCIT_C115575
+
+NCIT:Disease or Disorder: http://purl.obolibrary.org/obo/NCIT_C2991
+
+NCIT:Hospital: http://purl.obolibrary.org/obo/NCIT_C16696

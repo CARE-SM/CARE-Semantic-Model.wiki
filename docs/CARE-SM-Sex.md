@@ -11,3 +11,21 @@ The module shows how the individual, defined as a patient, possesses an personal
         <img src="https://raw.githubusercontent.com/CARE-SM/CARE-Semantic-Model/main/images/CARE-SM-Sex.png">
     </a>
 </p>
+
+**OBO Foundry terms used:**
+
+OBI:patient role: http://purl.obolibrary.org/obo/OBI_0000093
+
+NCIT:Data capture: http://purl.obolibrary.org/obo/NCIT_C142470
+
+NCIT:Observation Result: http://purl.obolibrary.org/obo/NCIT_C70856
+
+NCIT:Sex: http://purl.obolibrary.org/obo/NCIT_C28421
+
+NCIT:Female: http://purl.obolibrary.org/obo/NCIT_C16576
+
+NCIT:Male: http://purl.obolibrary.org/obo/NCIT_C20197
+
+NCIT:Undetermined: http://purl.obolibrary.org/obo/NCIT_C124294
+
+NCIT:Unknown: http://purl.obolibrary.org/obo/NCIT_C17998

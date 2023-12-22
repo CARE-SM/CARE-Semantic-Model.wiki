@@ -11,3 +11,13 @@ The module shows how the individual, defined as a patient, possesses an personal
         <img src="https://raw.githubusercontent.com/CARE-SM/CARE-Semantic-Model/main/images/CARE-SM-Deathdate.png">
     </a>
 </p>
+
+**OBO Foundry terms used:**
+
+OBI:patient role: http://purl.obolibrary.org/obo/OBI_0000093
+
+NCIT:Data capture: http://purl.obolibrary.org/obo/NCIT_C142470
+
+NCIT:Observation Result: http://purl.obolibrary.org/obo/NCIT_C70856
+
+NCIT:Deathdate: http://purl.obolibrary.org/obo/NCIT_C70810

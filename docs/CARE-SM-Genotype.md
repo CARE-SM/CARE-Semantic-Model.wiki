@@ -11,3 +11,13 @@ The module shows how the individual, defined as a patient, possesses a medical c
         <img src="https://raw.githubusercontent.com/CARE-SM/CARE-Semantic-Model/main/images/CARE-SM-Genotype.png">
     </a>
 </p>
+
+**OBO Foundry terms used:**
+
+OBI:patient role: http://purl.obolibrary.org/obo/OBI_0000093
+
+NCIT:Genetic Testing: http://purl.obolibrary.org/obo/NCIT_C15709
+
+NCIT:Genomic Identifier: http://purl.obolibrary.org/obo/NCIT_C45766
+
+NCIT:Gene: http://purl.obolibrary.org/obo/NCIT_C16612

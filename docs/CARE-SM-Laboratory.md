@@ -10,3 +10,22 @@ The module shows how the individual, defined as a patient, participates in a lab
         <img src="https://raw.githubusercontent.com/CARE-SM/CARE-Semantic-Model/main/images/CARE-SM-Laboratory.png">
     </a>
 </p>
+
+
+**OBO Foundry terms used:**
+
+OBI:patient role: http://purl.obolibrary.org/obo/OBI_0000093
+
+NCIT:Laboratory procedure: http://purl.obolibrary.org/obo/NCIT_C25294
+
+NCIT:Observation Result: http://purl.obolibrary.org/obo/NCIT_C70856
+
+NCIT:Anatomic Structure, System, or Substance: http://purl.obolibrary.org/obo/NCIT_C12219
+
+NCIT:Blood: http://purl.obolibrary.org/obo/NCIT_C12434
+
+NCIT:Drug, Food, Chemical or Biomedical Material: http://purl.obolibrary.org/obo/NCIT_C1908
+
+NCIT:Creatinine: http://purl.obolibrary.org/obo/NCIT_C399
+
+UO:Milligram: http://purl.obolibrary.org/obo/UO_0000022

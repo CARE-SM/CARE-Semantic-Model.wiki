@@ -12,3 +12,15 @@ The module shows how the individual, defined as a patient, participates in an in
         <img src="https://raw.githubusercontent.com/CARE-SM/CARE-Semantic-Model/main/images/CARE-SM-Consent.png">
     </a>
 </p>
+
+**OBO Foundry terms used:**
+
+OBI:patient role: http://purl.obolibrary.org/obo/OBI_0000093
+
+OBI:informed consent process: http://purl.obolibrary.org/obo/OBI_0000810
+
+DUI:data use permission: http://purl.obolibrary.org/obo/DUO_0000001
+
+OBIB:willingness to be contacted for a research study: http://purl.obolibrary.org/obo/OBIB_0000488
+
+NCIT:Consent: http://purl.obolibrary.org/obo/NCIT_C25460

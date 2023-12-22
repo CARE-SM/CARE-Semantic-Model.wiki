@@ -11,3 +11,15 @@ The module shows how the individual, defined as a patient, possesses a disabilit
         <img src="https://raw.githubusercontent.com/CARE-SM/CARE-Semantic-Model/main/images/CARE-SM-Disability.png">
     </a>
 </p>
+
+**OBO Foundry terms used:**
+
+OBI:patient role: http://purl.obolibrary.org/obo/OBI_0000093
+
+NCIT:Clinical or Research Assessment Question: http://purl.obolibrary.org/obo/NCIT_C91102
+
+NCIT:Edmonton Symptom Assessment System: http://purl.obolibrary.org/obo/NCIT_C107391
+
+NCIT:Observation Result: http://purl.obolibrary.org/obo/NCIT_C70856
+
+OBI:Protocol: http://purl.obolibrary.org/obo/OBI_0000272

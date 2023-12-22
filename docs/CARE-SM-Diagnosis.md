@@ -11,3 +11,15 @@ The module shows how the individual, defined as a patient, possesses a medical c
         <img src="https://raw.githubusercontent.com/CARE-SM/CARE-Semantic-Model/main/images/CARE-SM-Diagnosis.png">
     </a>
 </p>
+
+**OBO Foundry terms used:**
+
+OBI:patient role: http://purl.obolibrary.org/obo/OBI_0000093
+
+NCIT:Diagnostic Procedure: http://purl.obolibrary.org/obo/NCIT_C18020
+
+NCIT:Observation Result: http://purl.obolibrary.org/obo/NCIT_C70856
+
+NCIT:Disease or Disorder: http://purl.obolibrary.org/obo/NCIT_C2991
+
+NCIT:Undiagnosed: http://purl.obolibrary.org/obo/NCIT_C113725

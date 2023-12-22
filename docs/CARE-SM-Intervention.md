@@ -11,3 +11,23 @@ The module shows how the individual, defined as a patient, participates in a med
         <img src="https://raw.githubusercontent.com/CARE-SM/CARE-Semantic-Model/main/images/CARE-SM-Intervention.png">
     </a>
 </p>
+
+**OBO Foundry terms used:**
+
+OBI:patient role: http://purl.obolibrary.org/obo/OBI_0000093
+
+NCIT:Intervention or Procedure: http://purl.obolibrary.org/obo/NCIT_C25218
+
+NCIT:Tumor Resection: http://purl.obolibrary.org/obo/NCIT_C164212
+
+NCIT:Route of Administration: http://purl.obolibrary.org/obo/NCIT_C38114
+
+NCIT:Intravenous Route of Administration: http://purl.obolibrary.org/obo/NCIT_C38276
+
+NCIT:Drug Product Component: http://purl.obolibrary.org/obo/NCIT_C177929
+
+OBI:Protocol: http://purl.obolibrary.org/obo/OBI_0000272
+
+NCIT:Anatomic Structure, System, or Substance: http://purl.obolibrary.org/obo/NCIT_C12219
+
+NCIT:Lung Tissue: http://purl.obolibrary.org/obo/NCIT_C33024

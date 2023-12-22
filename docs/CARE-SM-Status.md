@@ -11,3 +11,21 @@ The module shows how the individual, defined as a patient, possesses an personal
         <img src="https://raw.githubusercontent.com/CARE-SM/CARE-Semantic-Model/main/images/CARE-SM-Status.png">
     </a>
 </p>
+
+**OBO Foundry terms used:**
+
+OBI:patient role: http://purl.obolibrary.org/obo/OBI_0000093
+
+NCIT:Data capture: http://purl.obolibrary.org/obo/NCIT_C142470
+
+NCIT: Observation Result: http://purl.obolibrary.org/obo/NCIT_C70856
+
+NCIT:Patient Status: http://purl.obolibrary.org/obo/NCIT_C166244
+
+NCIT:Lost To Follow-Up: http://purl.obolibrary.org/obo/NCIT_C48227
+
+NCIT:Refusal to Participate http://purl.obolibrary.org/obo/NCIT_C124784
+
+SIO:dead: http://semanticscience.org/resource/SIO_010059
+
+SIO:Alive: http://semanticscience.org/resource/SIO_010058

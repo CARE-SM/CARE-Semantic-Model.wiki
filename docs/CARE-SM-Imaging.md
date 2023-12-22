@@ -9,3 +9,20 @@ The module shows how the individual, defined as a patient, participates in a med
         <img src="https://raw.githubusercontent.com/CARE-SM/CARE-Semantic-Model/main/images/CARE-SM-Imaging.png">
     </a>
 </p>
+
+
+**OBO Foundry terms used:**
+
+OBI:patient role: http://purl.obolibrary.org/obo/OBI_0000093
+
+NCIT:Imaging Technique: http://purl.obolibrary.org/obo/NCIT_C17369
+
+NCIT:X-Ray Imaging: http://purl.obolibrary.org/obo/NCIT_C38101
+
+NCIT:Anatomic Structure, System, or Substance: http://purl.obolibrary.org/obo/NCIT_C12219
+
+NCIT:Head: http://purl.obolibrary.org/obo/NCIT_C12419
+
+NCIT:Image Identifier: http://purl.obolibrary.org/obo/NCIT_C81289
+
+OBI:Protocol: http://purl.obolibrary.org/obo/OBI_0000272
