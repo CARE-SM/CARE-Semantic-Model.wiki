@@ -7,8 +7,8 @@ This module describes the data element in the Common Data Elemments group. These
 The module shows how the individual, defined as a patient, possesses a medical condition which is a certain sign/symptom/phenotype (measured in this case using HPO codes). This patient participates in a diagnosis procedure that has as output, the observational result referencing its condition.
 
 <p align="center">
-    <a href="https://raw.githubusercontent.com/CARE-SM/CARE-Semantic-Model/main/images/CARE-SM-Symptoms.png" target="_blank">
-        <img src="https://raw.githubusercontent.com/CARE-SM/CARE-Semantic-Model/main/images/CARE-SM-Symptoms.png">
+    <a href="https://raw.githubusercontent.com/CARE-SM/CARE-Semantic-Model/main/images/CARE-SM-Symptom.png" target="_blank">
+        <img src="https://raw.githubusercontent.com/CARE-SM/CARE-Semantic-Model/main/images/CARE-SM-Symptom.png">
     </a>
 </p>
 

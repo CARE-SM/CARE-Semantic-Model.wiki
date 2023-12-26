@@ -4,11 +4,11 @@ This module describes the data element in the Common Data Elemments group. These
 
 ## Data visualization:
 
-The module shows how the individual, defined as a patient, possesses a medical condition which is a certain genetic variant. This patient participates in a genetic test procedure that has as output, the observational result (measured as HGNC/HGVS/OMIM code) referencing its genetic finding.
+The module shows how the individual, defined as a patient, participates in a genetic testing process related to identifying a patient genetic variants mutation using the gene and genetic variant identifiers (coded using HGVS/HGNC/OMIM nomenclature).
 
 <p align="center">
-    <a href="https://raw.githubusercontent.com/CARE-SM/CARE-Semantic-Model/main/images/CARE-SM-Genotype.png" target="_blank">
-        <img src="https://raw.githubusercontent.com/CARE-SM/CARE-Semantic-Model/main/images/CARE-SM-Genotype.png">
+    <a href="https://raw.githubusercontent.com/CARE-SM/CARE-Semantic-Model/main/images/CARE-SM-Genotype-variant.png" target="_blank">
+        <img src="https://raw.githubusercontent.com/CARE-SM/CARE-Semantic-Model/main/images/CARE-SM-Genotype-variant.png">
     </a>
 </p>
 
