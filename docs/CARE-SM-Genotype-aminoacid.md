@@ -5,8 +5,8 @@
 The module shows how the individual, defined as a patient, participates in a genetic testing process related to the aminoacid position assessment of a certain protein (defined using Uniprot code).
 
 <p align="center">
-    <a href="https://raw.githubusercontent.com/CARE-SM/CARE-Semantic-Model/main/images/CARE-SM-Genotype-aminoacid_position.png" target="_blank">
-        <img src="https://raw.githubusercontent.com/CARE-SM/CARE-Semantic-Model/main/images/CARE-SM-Genotype-aminoacid_position.png">
+    <a href="https://raw.githubusercontent.com/CARE-SM/CARE-Semantic-Model/main/images/CARE-SM-Genotype-aminoacid.png" target="_blank">
+        <img src="https://raw.githubusercontent.com/CARE-SM/CARE-Semantic-Model/main/images/CARE-SM-Genotype-aminoacid.png">
     </a>
 </p>
 
