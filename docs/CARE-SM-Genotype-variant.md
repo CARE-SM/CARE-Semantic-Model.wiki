@@ -18,6 +18,8 @@ OBI:patient role: http://purl.obolibrary.org/obo/OBI_0000093
 
 NCIT:Genetic Testing: http://purl.obolibrary.org/obo/NCIT_C15709
 
-NCIT:Genomic Identifier: http://purl.obolibrary.org/obo/NCIT_C45766
+NCIT:Microarray Analysis: http://purl.obolibrary.org/obo/NCIT_C18477
 
-NCIT:Gene: http://purl.obolibrary.org/obo/NCIT_C16612
+NCIT:Blood Sample: http://purl.obolibrary.org/obo/NCIT_C17610 
+
+NCIT:Genomic Identifier: http://purl.obolibrary.org/obo/NCIT_C45766

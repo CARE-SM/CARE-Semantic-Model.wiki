@@ -18,8 +18,6 @@ OBI:patient role: http://purl.obolibrary.org/obo/OBI_0000093
 
 NCIT:Diagnostic Procedure: http://purl.obolibrary.org/obo/NCIT_C18020
 
-NCIT:Observation Result: http://purl.obolibrary.org/obo/NCIT_C70856
-
-NCIT:Disease or Disorder: http://purl.obolibrary.org/obo/NCIT_C2991
+NCIT:Diagnosis Code: http://purl.obolibrary.org/obo/NCIT_C154625
 
 NCIT:Undiagnosed: http://purl.obolibrary.org/obo/NCIT_C113725

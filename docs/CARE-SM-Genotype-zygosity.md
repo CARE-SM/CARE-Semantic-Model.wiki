@@ -17,7 +17,9 @@ OBI:patient role: http://purl.obolibrary.org/obo/OBI_0000093
 
 NCIT:Genetic Testing: http://purl.obolibrary.org/obo/NCIT_C15709
 
-OBI:Protocol: http://purl.obolibrary.org/obo/OBI_0000272
+NCIT:Microarray Analysis: http://purl.obolibrary.org/obo/NCIT_C18477
+
+NCIT:Blood Sample: http://purl.obolibrary.org/obo/NCIT_C17610 
 
 NCIT:Genomic Identifier: http://purl.obolibrary.org/obo/NCIT_C45766
 
@@ -30,3 +32,5 @@ NCIT:Hemizygosity: http://purl.obolibrary.org/obo/NCIT_C64346
 NCIT:Heterozygosity: http://purl.obolibrary.org/obo/NCIT_C45825
 
 NCIT:Nullizygosity: http://purl.obolibrary.org/obo/NCIT_C148063
+
+NCIT:Compound Heterozygosity: http://purl.obolibrary.org/obo/NCIT_C198518

@@ -24,5 +24,3 @@ NCIT:Anatomic Structure, System, or Substance: http://purl.obolibrary.org/obo/NC
 NCIT:Head: http://purl.obolibrary.org/obo/NCIT_C12419
 
 NCIT:Image Identifier: http://purl.obolibrary.org/obo/NCIT_C81289
-
-OBI:Protocol: http://purl.obolibrary.org/obo/OBI_0000272

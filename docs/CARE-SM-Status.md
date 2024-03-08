@@ -20,7 +20,7 @@ NCIT:Data capture: http://purl.obolibrary.org/obo/NCIT_C142470
 
 NCIT: Observation Result: http://purl.obolibrary.org/obo/NCIT_C70856
 
-NCIT:Patient Status: http://purl.obolibrary.org/obo/NCIT_C166244
+NCIT:Status Code: http://purl.obolibrary.org/obo/NCIT_C164628
 
 NCIT:Lost To Follow-Up: http://purl.obolibrary.org/obo/NCIT_C48227
 

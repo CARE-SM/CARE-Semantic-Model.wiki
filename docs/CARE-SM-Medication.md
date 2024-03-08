@@ -23,7 +23,7 @@ NCIT:Intravenous Route of Administration: http://purl.obolibrary.org/obo/NCIT_C3
 
 NCIT:Drug Product Component: http://purl.obolibrary.org/obo/NCIT_C177929
 
-OBI:Protocol: http://purl.obolibrary.org/obo/OBI_0000272
+NCIT:Specification: http://purl.obolibrary.org/obo/OBI_0000272
 
 UO:Milligram: http://purl.obolibrary.org/obo/UO_0000022
 

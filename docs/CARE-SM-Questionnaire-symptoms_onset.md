@@ -19,10 +19,6 @@ OBI:patient role: http://purl.obolibrary.org/obo/OBI_0000093
 
 NCIT:Clinical or Research Assessment Question: http://purl.obolibrary.org/obo/NCIT_C91102
 
-NCIT:Education Level: http://purl.obolibrary.org/obo/NCIT_C17953
-
 NCIT:Observation Result: http://purl.obolibrary.org/obo/NCIT_C70856
-
-OBI:Protocol: http://purl.obolibrary.org/obo/OBI_0000272
 
 NCIT:Symptom Onset: http://purl.obolibrary.org/obo/NCIT_C124353

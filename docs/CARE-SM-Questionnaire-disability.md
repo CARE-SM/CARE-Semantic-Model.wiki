@@ -24,4 +24,4 @@ NCIT:Edmonton Symptom Assessment System: http://purl.obolibrary.org/obo/NCIT_C10
 
 NCIT:Observation Result: http://purl.obolibrary.org/obo/NCIT_C70856
 
-OBI:Protocol: http://purl.obolibrary.org/obo/OBI_0000272
+NCIT:Disability: http://purl.obolibrary.org/obo/NCIT_C21007

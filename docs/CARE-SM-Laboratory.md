@@ -18,6 +18,8 @@ OBI:patient role: http://purl.obolibrary.org/obo/OBI_0000093
 
 NCIT:Laboratory procedure: http://purl.obolibrary.org/obo/NCIT_C25294
 
+NCIT:Creatinine Clearance Adjusted for BSA: http://purl.obolibrary.org/obo/NCIT_C147324
+
 NCIT:Observation Result: http://purl.obolibrary.org/obo/NCIT_C70856
 
 NCIT:Anatomic Structure, System, or Substance: http://purl.obolibrary.org/obo/NCIT_C12219
