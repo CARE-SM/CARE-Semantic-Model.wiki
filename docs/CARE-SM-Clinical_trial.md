@@ -18,6 +18,4 @@ NCIT:Clinical trial: http://purl.obolibrary.org/obo/NCIT_C71104
 
 NCIT:Clinical Trial Final Report: http://purl.obolibrary.org/obo/NCIT_C115575
 
-NCIT:Disease or Disorder: http://purl.obolibrary.org/obo/NCIT_C2991
-
 NCIT:Hospital: http://purl.obolibrary.org/obo/NCIT_C16696

@@ -1,8 +1,8 @@
-# Disability
+# Education
 
 ## Data visualization:
 
-The module shows how the individual, defined as a patient, participates in a questionnaire. Questionnaire protocol defines a question(activity), in this case, a education level assessment question and its code as output.
+The module shows how the individual, defined as a patient, possesses an personal attribute which is the level of education. This patient participates in a education level assessment process that has as output, the value measured by International Standard Classification of Education.
 
 <p align="center">
     <a href="https://raw.githubusercontent.com/CARE-SM/CARE-Semantic-Model/main/images/CARE-SM-Education.png" target="_blank">
@@ -10,14 +10,16 @@ The module shows how the individual, defined as a patient, participates in a que
     </a>
 </p>
 
-**OBO Foundry terms used:**
+**Domain_specific ontological terms used:**
 
 OBI:patient role: http://purl.obolibrary.org/obo/OBI_0000093
 
-NCIT:Clinical or Research Assessment Question: http://purl.obolibrary.org/obo/NCIT_C91102
+NCIT:Data Capture: http://purl.obolibrary.org/obo/NCIT_C142470
 
 NCIT:Education Level: http://purl.obolibrary.org/obo/NCIT_C17953
 
 NCIT:Observation Result: http://purl.obolibrary.org/obo/NCIT_C70856
 
-OBI:Protocol: http://purl.obolibrary.org/obo/OBI_0000272
+NCIT:Specification: http://purl.obolibrary.org/obo/NCIT_C73537
+
+Wikidata:International Standard Classification of Education: https://www.wikidata.org/wiki/Q1390351

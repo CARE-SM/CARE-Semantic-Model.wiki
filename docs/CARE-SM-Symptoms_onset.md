@@ -7,17 +7,16 @@ This module describes the data element in the Common Data Elemments group. These
 The module shows how the individual, defined as a patient, participates in a questionnaire. Questionnaire protocol defines a question(activity), in this case, a symptom onset assessment question and its output. the output could be defined using ISO 8601 formatted for date, or an integer for age.
 
 <p align="center">
-    <a href="https://raw.githubusercontent.com/CARE-SM/CARE-Semantic-Model/main/images/CARE-SM-Questionnaire-symptoms_onset.png" target="_blank">
-        <img src="https://raw.githubusercontent.com/CARE-SM/CARE-Semantic-Model/main/images/CARE-SM-Questionnaire-symptoms_onset.png">
+    <a href="https://raw.githubusercontent.com/CARE-SM/CARE-Semantic-Model/main/images/CARE-SM-Symptoms_onset.png" target="_blank">
+        <img src="https://raw.githubusercontent.com/CARE-SM/CARE-Semantic-Model/main/images/CARE-SM-Symptoms_onset.png">
     </a>
 </p>
-
 
 **OBO Foundry terms used:**
 
 OBI:patient role: http://purl.obolibrary.org/obo/OBI_0000093
 
-NCIT:Clinical or Research Assessment Question: http://purl.obolibrary.org/obo/NCIT_C91102
+NCIT:Data Capture: http://purl.obolibrary.org/obo/NCIT_C142470
 
 NCIT:Observation Result: http://purl.obolibrary.org/obo/NCIT_C70856
 

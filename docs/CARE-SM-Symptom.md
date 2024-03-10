@@ -20,5 +20,3 @@ OBI:patient role: http://purl.obolibrary.org/obo/OBI_0000093
 NCIT:Diagnostic Procedure: http://purl.obolibrary.org/obo/NCIT_C18020
 
 NCIT:Phenotype: http://purl.obolibrary.org/obo/NCIT_C16977
-
-NCIT:Sign or Symptom: http://purl.obolibrary.org/obo/NCIT_C100104

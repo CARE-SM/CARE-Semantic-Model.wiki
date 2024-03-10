@@ -26,7 +26,7 @@ NCIT:Intravenous Route of Administration: http://purl.obolibrary.org/obo/NCIT_C3
 
 NCIT:Drug Product Component: http://purl.obolibrary.org/obo/NCIT_C177929
 
-NCIT:Specification: http://purl.obolibrary.org/obo/OBI_0000272
+NCIT:Specification: http://purl.obolibrary.org/obo/NCIT_C73537
 
 NCIT:Anatomic Structure, System, or Substance: http://purl.obolibrary.org/obo/NCIT_C12219
 
