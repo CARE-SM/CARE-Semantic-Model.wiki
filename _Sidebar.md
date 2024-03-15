@@ -8,7 +8,7 @@
         * [Deathdate](https://github.com/CARE-SM/CARE-Semantic-Model/wiki/CARE-SM-Deathdate)
         * [First confirmed visit](https://github.com/CARE-SM/CARE-Semantic-Model/wiki/CARE-SM-First_visit)
         * [Participation status](https://github.com/CARE-SM/CARE-Semantic-Model/wiki/CARE-SM-Status)
-        * [Symptoms onset](https://github.com/CARE-SM/CARE-Semantic-Model/wiki/CARE-SM-Questionnaire-symptoms_onset)
+        * [Symptoms onset](https://github.com/CARE-SM/CARE-Semantic-Model/wiki/CARE-SM-Symptoms_onset)
 
     * Demographic and questionnaire/PROMs representations:
         * [Sex](https://github.com/CARE-SM/CARE-Semantic-Model/wiki/CARE-SM-Sex)
