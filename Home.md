@@ -84,7 +84,7 @@ Based on CARE-SM Core structure, several data element representations can be per
 
 3. Conditions and findings assesments:
     * [Diagnosis](https://github.com/CARE-SM/CARE-Semantic-Model/wiki/CARE-SM-Diagnosis) - Patient disease diagnosis
-    * [Symptom/phenotype assessment](https://github.com/CARE-SM/CARE-Semantic-Model/wiki/CARE-SM-Symptom) -  Patient symptom/phenotype assessment
+    * [Symptom/phenotype](https://github.com/CARE-SM/CARE-Semantic-Model/wiki/CARE-SM-Symptom) -  Patient symptom/phenotype assessment
 
 4. Clinical and molecular measurements:
     * [Laboratory measurement](https://github.com/CARE-SM/CARE-Semantic-Model/wiki/CARE-SM-Laboratory) - Patient laboratory measurements.

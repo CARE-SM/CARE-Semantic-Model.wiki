@@ -18,7 +18,7 @@
 
     * Conditions and findings assesments:
         * [Diagnosis](https://github.com/CARE-SM/CARE-Semantic-Model/wiki/CARE-SM-Diagnosis)
-        * [Symptom/phenotype assessment](https://github.com/CARE-SM/CARE-Semantic-Model/wiki/CARE-SM-Symptom)
+        * [Symptom/phenotype](https://github.com/CARE-SM/CARE-Semantic-Model/wiki/CARE-SM-Symptom)
 
     * Clinical and molecular measurements:
         * [Laboratory measurement](https://github.com/CARE-SM/CARE-Semantic-Model/wiki/CARE-SM-Laboratory)

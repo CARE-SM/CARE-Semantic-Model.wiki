@@ -1,4 +1,4 @@
-# Symptoms/signs/Phenotype
+# Symptoms/phenotype
 
 This module describes the data element in the Common Data Elemments group. These elements, defined by the JRC, can be found on the EU RD Platform at [this link](https://eu-rd-platform.jrc.ec.europa.eu/sites/default/files/CDS/EU_RD_Platform_CDS_Final.pdf).
 
