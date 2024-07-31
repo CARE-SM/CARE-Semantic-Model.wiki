@@ -20,6 +20,6 @@ NCIT:Education Level: http://purl.obolibrary.org/obo/NCIT_C17953
 
 NCIT:Observation Result: http://purl.obolibrary.org/obo/NCIT_C70856
 
-NCIT:Specification: http://purl.obolibrary.org/obo/NCIT_C73537
+OBI:protocol: http://purl.obolibrary.org/obo/OBI_0000272
 
 Wikidata:International Standard Classification of Education: https://www.wikidata.org/wiki/Q1390351

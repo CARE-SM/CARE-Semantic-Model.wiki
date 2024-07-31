@@ -17,3 +17,5 @@ OBI:patient role: http://purl.obolibrary.org/obo/OBI_0000093
 NCIT:Clinical or Research Assessment Question: http://purl.obolibrary.org/obo/NCIT_C91102
 
 NCIT:Observation Result: http://purl.obolibrary.org/obo/NCIT_C70856
+
+OBI:protocol: http://purl.obolibrary.org/obo/OBI_0000272
