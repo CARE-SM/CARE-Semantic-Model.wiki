@@ -22,5 +22,3 @@ OBI:informed consent process: http://purl.obolibrary.org/obo/OBI_0000810
 DUI:data use permission: http://purl.obolibrary.org/obo/DUO_0000001
 
 OBIB:willingness to be contacted for a research study: http://purl.obolibrary.org/obo/OBIB_0000488
-
-NCIT:Consent: http://purl.obolibrary.org/obo/NCIT_C25460
